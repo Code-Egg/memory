@@ -1,0 +1,5 @@
+{
+  "name": "MindMatch AI",
+  "description": "A premium Memory Card Game featuring three difficulty levels, synthesized sound effects, and an AI-powered theme generator using Google Gemini.",
+  "requestFramePermissions": []
+}
